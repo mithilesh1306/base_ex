@@ -1,0 +1,5 @@
+# Ignore Firebase Admin SDK keys
+*-firebase-adminsdk-*.json
+
+# Ignore Maven/Java build output folder
+target/
